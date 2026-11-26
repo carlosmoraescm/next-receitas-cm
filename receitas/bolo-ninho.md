@@ -19,4 +19,4 @@
 
 1. Bata os ingredientes numa batedeira, deixando o fermento por último.
 2. Leve ao forno a 200 graus por cerca de 15 minutos.
-3. Deixe esfriar e sirva
+3. Deixe esfriar e sirva.
